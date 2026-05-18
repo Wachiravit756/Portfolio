@@ -1,11 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <title>My Vibrant Portfolio</title>
 </head>
+
 <body>
-    hello world
+
+    <header>
+        <a href="#" class="logo">MyPortfolio</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Hi, I'm <span class="highlight-cyan">Alex</span></h1>
+        <h2>A <span class="highlight-pink">Creative Developer</span></h2>
+        <p>I build vibrant, exciting, and accessible web experiences.</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Neon Task App</h3>
+                <p>A simple, vibrant to-do list application built with HTML, CSS, and vanilla JavaScript.</p>
+                <a href="#" class="project-link">See Project &rarr;</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Cyberpunk Weather</h3>
+                <p>A weather dashboard that fetches live data using an API and displays it in a futuristic theme.</p>
+                <a href="#" class="project-link">See Project &rarr;</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Synthwave Blog</h3>
+                <p>A fully responsive blog layout designed with modern CSS Grid and Flexbox techniques.</p>
+                <a href="#" class="project-link">See Project &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>Want to work together? Let's connect!</p>
+        <div class="social-links">
+            <a href="#">Email Me</a>
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </div>
+        <p style="margin-top: 20px; font-size: 0.8rem; color: #7a6b94;">
+            &copy; 2026 MyPortfolio. Built with HTML & CSS.
+        </p>
+    </footer>
+
 </body>
+
 </html>

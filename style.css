@@ -1,0 +1,197 @@
+:root {
+    --bg: #ffffff;
+    --text: #000000;
+    --text-muted: #d1c4e9;
+    --header-bg: #4baef0;
+    --surface: #1a0b2e;
+    --surface-alt: #2b124c;
+    --surface-dark: #11051f;
+    --accent-pink: #ffffff;
+    --accent-yellow: #ffcc00;
+    --btn-hover-text: #1a0b2e;
+    --shadow-cyan: rgba(0, 240, 255, 0.2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Vibrant deep background color */
+    background-color: var(--bg);
+    color: var(--text);
+    /* White text for readability */
+    line-height: 1.6;
+}
+
+/* --- 2. HEADER & NAVIGATION --- */
+header {
+    background-color: var(--header-bg);
+    /* Slightly lighter purple */
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    /* Puts logo on left, nav on right */
+    align-items: center;
+    border-bottom: 3px solid var(--accent-pink);
+    /* Hot pink accent line */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--accent-cyan);
+    /* Cyan color */
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    /* Removes bullet points */
+    display: flex;
+    gap: 20px;
+    /* Space between links */
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    /* Smooth color change on hover */
+}
+
+.nav-links a:hover {
+    color: var(--accent-yellow);
+    /* Yellow on hover */
+}
+
+/* --- 3. HERO SECTION (Introduction) --- */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* The span tags let us color specific words */
+.highlight-pink {
+    color: var(--accent-pink);
+}
+
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: var(--text-muted);
+    /* Light purple-gray */
+}
+
+.btn {
+    background-color: var(--accent-pink);
+    color: var(--text);
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    /* Rounded pill shape */
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: var(--accent-cyan);
+    /* Changes to cyan */
+    color: var(--btn-hover-text);
+    /* Dark text */
+    transform: scale(1.05);
+    /* Grows slightly */
+}
+
+/* --- 4. PROJECTS SECTION --- */
+.projects {
+    padding: 60px 50px;
+    background-color: var(--surface);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--accent-yellow);
+    /* Yellow title */
+    margin-bottom: 40px;
+}
+
+.project-grid {
+    display: grid;
+    /* This creates a responsive grid that adjusts columns automatically based on screen size */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background-color: var(--surface-alt);
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid var(--accent-cyan);
+    /* Cyan accent border */
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    /* Moves up on hover */
+    box-shadow: 0px 10px 20px var(--shadow-cyan);
+    /* Cyan glowing shadow */
+}
+
+.project-card h3 {
+    color: var(--accent-pink);
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.project-link {
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/* --- 5. FOOTER & CONTACT --- */
+footer {
+    background-color: var(--surface-dark);
+    /* Darkest purple */
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 3px solid var(--accent-yellow);
+    /* Yellow accent line */
+}
+
+footer p {
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    color: var(--accent-cyan);
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: var(--accent-pink);
+}
